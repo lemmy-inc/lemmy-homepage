@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja"
+      data-title-ja="海外アプリの日本展開パートナー | lemmy, Inc."
+      data-title-en="Japan Growth Partner for Consumer Apps | lemmy, Inc."
+      data-desc-ja="lemmy, Inc.は、コンシューマーアプリを日本市場で立ち上げ、伸ばすための戦略パートナーです。東京を拠点に、市場戦略・ローカライズからクリエイターマーケティング、広告まで一気通貫で支援します。"
+      data-desc-en="lemmy, Inc. is a Japan growth partner for consumer apps. Based in Tokyo, we work end-to-end—from market strategy and localization to creator marketing and paid growth.">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>海外アプリの日本展開パートナー | lemmy, Inc.</title>
+<meta name="description" content="lemmy, Inc.は、コンシューマーアプリを日本市場で立ち上げ、伸ばすための戦略パートナーです。東京を拠点に、市場戦略・ローカライズからクリエイターマーケティング、広告まで一気通貫で支援します。">
+<meta name="author" content="lemmy, Inc.">
+<link rel="canonical" href="https://lemmyinc.com/growth/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="lemmy, Inc.">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://lemmyinc.com/growth/">
+<meta property="og:title" content="海外アプリの日本展開パートナー | lemmy, Inc.">
+<meta property="og:description" content="lemmy, Inc.は、コンシューマーアプリを日本市場で立ち上げ、伸ばすための戦略パートナーです。東京を拠点に、市場戦略・ローカライズからクリエイターマーケティング、広告まで一気通貫で支援します。">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<script>
+/* language: ?lang= first, then saved choice, then browser language */
+(function () {
+  var d = document.documentElement, KEY = 'lemmy-lang', p = null, stored = null, lang;
+  try { p = new URLSearchParams(location.search).get('lang'); } catch (e) {}
+  try { stored = localStorage.getItem(KEY); } catch (e) {}
+  if (p === 'ja' || p === 'en') { lang = p; }
+  else if (stored === 'ja' || stored === 'en') { lang = stored; }
+  else { lang = /^ja/i.test(navigator.language || '') ? 'ja' : 'en'; }
+  d.setAttribute('lang', lang);
+  d.setAttribute('data-lang', lang);
+  window.__lemmyLang = lang;
+})();
+</script>
+<style>
+:root{
+  --paper:#f6f2ea; --ink:#22201c; --soft:#5d564c; --bengara:#8f3b2a; --kraft:#d9c7a6; --rule:#22201c;
+  --jp:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;
+  --en:"EB Garamond",Georgia,serif;
+  --s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:72px;--s9:112px;--s10:168px;
+  --gut:clamp(20px,5vw,80px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scrollbar-color:var(--ink) var(--paper)}
+body{background:var(--paper);color:var(--ink);font-family:var(--jp);font-weight:500;font-size:17px;line-height:2;line-break:strict;font-feature-settings:"palt" 0;-webkit-font-smoothing:antialiased;caret-color:var(--bengara)}
+::selection{background:var(--bengara);color:var(--paper)}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.28em}
+a:hover{color:var(--bengara)}
+:focus-visible{outline:2px solid var(--bengara);outline-offset:3px}
+
+header{display:flex;justify-content:space-between;align-items:baseline;padding:var(--s5) var(--gut);border-bottom:1px solid var(--rule)}
+header .name{font-weight:800;font-size:17px;letter-spacing:.04em;text-decoration:none}
+header .hright{display:flex;align-items:baseline;gap:var(--s6)}
+header nav{display:flex;gap:var(--s6);font-family:var(--en);font-size:18px}
+header nav a{text-decoration:none}
+header nav a:hover{text-decoration:underline}
+header nav a.here{color:var(--bengara)}
+.lang{display:flex;align-items:baseline;gap:7px;font-family:var(--en);font-size:15px;letter-spacing:.09em;white-space:nowrap}
+.lang button{font:inherit;letter-spacing:inherit;color:var(--soft);background:none;border:0;padding:0 1px;cursor:pointer}
+.lang button:hover{color:var(--bengara)}
+.lang button[aria-pressed="true"]{color:var(--bengara);text-decoration:underline;text-underline-offset:.3em}
+.lang .sep{color:var(--kraft)}
+
+/* opening: book title page, no slogan */
+.spread{max-width:1440px;margin:0 auto;padding:var(--s8) var(--gut);min-height:calc(100svh - 73px);display:flex;flex-direction:column;justify-content:flex-end}
+.spread .cats{font-family:var(--en);font-style:italic;font-size:20px;color:var(--bengara);margin-bottom:var(--s5)}
+.spread h1{font-family:var(--en);font-style:italic;font-weight:400;font-size:clamp(96px,16vw,220px);line-height:.85;letter-spacing:-.03em;margin:0 0 var(--s8);
+  animation:rise .9s cubic-bezier(.16,1,.3,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(.18em)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.spread h1{animation:none}}
+.spread .lead{font-size:clamp(18px,1.7vw,23px);line-height:2.05;font-weight:700;max-width:22em}
+.spread .meta{margin-top:var(--s9);padding-top:var(--s4);border-top:1px solid var(--rule);font-family:var(--en);font-size:18px;color:var(--soft);display:flex;gap:var(--s5);flex-wrap:wrap}
+.spread .meta span+span::before{content:"/";margin-right:var(--s5);color:var(--kraft)}
+
+.chapter{max-width:1440px;margin:0 auto;padding:var(--s9) var(--gut);border-top:1px solid var(--rule);display:grid;grid-template-columns:minmax(200px,3fr) minmax(0,8fr);gap:var(--s7)}
+.chapter h2{font-weight:800;font-size:clamp(28px,2.8vw,40px);line-height:1.5;letter-spacing:.02em}
+.toc{list-style:none}
+.toc li{padding:var(--s6) 0 var(--s7);border-bottom:1px solid rgba(34,32,28,.35)}
+.toc li:first-child{padding-top:0}
+.toc .line{display:flex;align-items:baseline;gap:var(--s3);font-family:var(--en);font-size:clamp(28px,3vw,44px);line-height:1.1}
+.toc .line .lead-dots{flex:1;border-bottom:2px dotted var(--soft);transform:translateY(-.25em);min-width:40px}
+.toc .line .kind{font-style:italic;font-size:.55em;color:var(--bengara)}
+.toc p{margin-top:var(--s4);max-width:38em}
+.toc .go{display:inline-block;margin-top:var(--s4);font-family:var(--en);font-size:19px;font-style:italic}
+
+.prose{max-width:1440px;margin:0 auto;padding:var(--s9) var(--gut);border-top:1px solid var(--rule);display:grid;grid-template-columns:minmax(200px,3fr) minmax(0,8fr);gap:var(--s7)}
+.prose > h2{font-weight:800;font-size:clamp(28px,2.8vw,40px);line-height:1.5}
+.prose h3{font-weight:700;font-size:clamp(24px,2.6vw,38px);line-height:1.7;letter-spacing:.01em;margin-bottom:var(--s8);max-width:18em;text-wrap:balance}
+.prose p{max-width:30em;text-indent:1em;font-size:18px;line-height:2.15}
+.prose p+p{margin-top:var(--s4)}
+
+.contact{max-width:1440px;margin:0 auto;padding:var(--s10) var(--gut) var(--s9)}
+.contact h2{font-family:var(--en);font-style:italic;font-weight:400;font-size:clamp(64px,9vw,6rem);line-height:1;letter-spacing:-.02em}
+.contact a{display:inline-block;margin-top:var(--s5);font-family:var(--en);font-size:clamp(26px,3.4vw,48px);word-break:break-all}
+
+.colophon{max-width:1440px;margin:0 auto;padding:0 var(--gut) var(--s9);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,640px)}
+.colophon .box{grid-column:2;border-top:3px double var(--rule);border-bottom:3px double var(--rule);padding:var(--s5) 0}
+.colophon h2{font-weight:800;font-size:22px;letter-spacing:.3em;margin-bottom:var(--s4)}
+.colophon dl{display:grid;grid-template-columns:6em 1fr;column-gap:var(--s5);row-gap:var(--s2);font-size:16px;line-height:1.85}
+.colophon dt{color:var(--soft);text-align-last:justify}
+footer{border-top:1px solid var(--rule);padding:var(--s5) var(--gut);display:flex;justify-content:space-between;flex-wrap:wrap;gap:var(--s4);font-family:var(--en);font-size:17px}
+footer a{text-decoration:none}
+
+/* growth page: same paper as the book */
+.ghead{max-width:1440px;margin:0 auto;padding:var(--s8) var(--gut) var(--s6);font-family:var(--en)}
+.ghead .back{font-style:italic;font-size:18px;text-decoration:none}
+.ghead .back:hover{text-decoration:underline}
+.insert{max-width:1440px;margin:0 auto;padding:0 var(--gut) var(--s9);font-family:var(--en);font-size:20px;line-height:1.55}
+.insert h1{font-weight:500;font-size:clamp(44px,6.4vw,6rem);line-height:1;letter-spacing:-.02em;max-width:13em;margin:0 0 var(--s8);font-style:normal}
+.insert h1 i{font-weight:400}
+.insert .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s8)}
+.insert .intro p{font-size:clamp(22px,2vw,28px);line-height:1.45;margin-bottom:var(--s4)}
+.insert h2{font-weight:500;font-style:italic;font-size:26px;margin:0 0 var(--s4);color:var(--bengara)}
+.insert .what p{margin-bottom:var(--s4);max-width:34em}
+.insert ul{list-style:none;border-top:1px solid var(--ink);margin-top:var(--s5)}
+.insert li{padding:var(--s3) 0;border-bottom:1px solid var(--ink)}
+.insert .how{margin-top:var(--s8);padding-top:var(--s6);border-top:1px solid var(--ink)}
+.insert ol{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s7)}
+.insert ol li{counter-increment:s;border:0;padding:0}
+.insert ol li::before{content:counter(s);display:block;font-size:72px;line-height:1;font-style:italic;margin-bottom:var(--s3)}
+.insert ol b{display:block;font-weight:500;font-size:24px;line-height:1.25;margin-bottom:var(--s2)}
+.insert .ask{margin-top:var(--s8);padding-top:var(--s6);border-top:1px solid var(--ink);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s8);align-items:end}
+.insert .ask p{font-size:clamp(22px,2vw,28px);line-height:1.4}
+.insert .ask a{font-size:clamp(26px,3vw,44px);font-style:italic;word-break:break-all}
+.insert .facts{margin-top:var(--s8);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s5);font-size:17px;border-top:1px solid var(--ink);padding-top:var(--s4)}
+.insert .facts dt{font-style:italic;color:var(--bengara)}
+
+/* English setting: Garamond throughout, book rhythm */
+html[lang="en"] body,
+html[lang="en"] h1,html[lang="en"] h2,html[lang="en"] h3,
+html[lang="en"] p,html[lang="en"] li,html[lang="en"] dt,html[lang="en"] dd,
+html[lang="en"] a,html[lang="en"] button{font-family:var(--en)}
+html[lang="en"] body{font-size:18px;line-height:1.8}
+html[lang="en"] .spread .lead{line-height:1.6}
+html[lang="en"] .chapter h2{font-weight:500;letter-spacing:0}
+html[lang="en"] .toc p{line-height:1.75}
+html[lang="en"] .prose > h2{font-weight:500}
+html[lang="en"] .prose h3{font-weight:500;font-size:clamp(24px,2.4vw,34px);line-height:1.4}
+html[lang="en"] .prose p{line-height:1.9;max-width:32em}
+html[lang="en"] .colophon h2{letter-spacing:.22em;font-weight:500;font-size:20px}
+html[lang="en"] .colophon dl{line-height:1.7}
+html[lang="en"] p,html[lang="en"] li{text-wrap:pretty}
+
+/* Japanese setting: phrase-aware line breaks where supported, no orphan last lines */
+html[lang="ja"] body{word-break:auto-phrase}
+html[lang="ja"] p,html[lang="ja"] li{text-wrap:pretty}
+
+html[lang="en"] .insert h1{text-wrap:balance}
+
+/* Japanese setting on the English-built insert */
+html[lang="ja"] .insert h1{font-size:clamp(30px,4.4vw,4.2rem);line-height:1.3;letter-spacing:.01em;max-width:12em}
+html[lang="ja"] .insert h2{font-style:normal;letter-spacing:.03em}
+html[lang="ja"] .insert .intro p,
+html[lang="ja"] .insert .what p,
+html[lang="ja"] .insert li,
+html[lang="ja"] .insert b,
+html[lang="ja"] .insert .ask p{font-family:var(--jp)}
+html[lang="ja"] .insert .intro p{font-size:clamp(18px,1.8vw,24px);line-height:1.85}
+html[lang="ja"] .insert .what p{line-height:1.95}
+html[lang="ja"] .insert ul li{padding:var(--s4) 0;line-height:1.7}
+html[lang="ja"] .insert ol b{font-weight:800;font-size:21px;line-height:1.5;margin-bottom:var(--s2)}
+html[lang="ja"] .insert .facts dt{font-style:normal}
+
+@media (max-width:860px){
+  body{font-size:16px}
+  header{flex-direction:column;gap:var(--s2)}
+  header .hright{width:100%;justify-content:space-between;gap:var(--s4)}
+  header nav{gap:var(--s4);font-size:15px}
+  header nav a{white-space:nowrap}
+  .lang{font-size:14px;gap:6px}
+  .spread{padding:var(--s7) var(--gut) var(--s8);min-height:calc(100svh - 96px)}
+  .spread h1{font-size:clamp(72px,22vw,140px)}
+  .spread .meta{gap:var(--s2) var(--s4);margin-top:var(--s7)}
+  .spread .meta span+span::before{content:none}
+  .chapter,.prose{grid-template-columns:1fr;padding:var(--s8) var(--gut)}
+  .insert{padding:0 var(--gut) var(--s8);font-size:18px}
+  .ghead{padding:var(--s6) var(--gut) var(--s5)}
+  .insert .cols,.insert .ask{grid-template-columns:1fr;gap:var(--s6)}
+  .insert ol{grid-template-columns:1fr;gap:var(--s6)}
+  .insert .facts{grid-template-columns:1fr;gap:var(--s4)}
+  .colophon{grid-template-columns:1fr}.colophon .box{grid-column:1}
+  .contact{padding:var(--s9) var(--gut) var(--s8)}
+}
+</style>
+</head>
+
+<body class="growth">
+<header>
+  <a class="name" href="../">lemmy, Inc.</a>
+  <div class="hright">
+    <nav aria-label="main">
+      <a href="../#business" data-ja="事業内容" data-en="Business">事業内容</a>
+      <a href="../#company" data-ja="会社概要" data-en="Company">会社概要</a>
+      <a href="../#contact" data-ja="お問い合わせ" data-en="Contact">お問い合わせ</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / 言語">
+      <button type="button" data-lang-btn="ja" aria-pressed="true">JP</button>
+      <span class="sep" aria-hidden="true">/</span>
+      <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="ghead"><a class="back" href="../">← lemmy, Inc.</a></div>
+  <article class="insert">
+    <h1 data-ja="コンシューマーアプリの<br>日本展開パートナー" data-en="Japan Growth Partner for <i>consumer apps</i>">コンシューマーアプリの<br>日本展開パートナー</h1>
+    <div class="cols">
+      <div class="intro">
+        <p data-ja="lemmy, Inc.は、コンシューマー向けアプリの日本市場展開を支援する戦略パートナーです。" data-en="lemmy, Inc. is your strategic partner for launching and scaling consumer apps in Japan.">lemmy, Inc.は、コンシューマー向けアプリの日本市場展開を支援する戦略パートナーです。</p>
+        <p data-ja="東京を拠点に、市場調査やローカライズから、クリエイターマーケティング、広告運用まで、1から10まで一気通貫で伴走します。" data-en="Based in Tokyo, we work end-to-end—from market positioning and localization to creator marketing and paid growth.">東京を拠点に、市場調査やローカライズから、クリエイターマーケティング、広告運用まで、1から10まで一気通貫で伴走します。</p>
+      </div>
+      <div class="what">
+        <h2 data-ja="わたしたちがやること" data-en="What we do">わたしたちがやること</h2>
+        <p data-ja="単発のプロモーションにとどまらず、チームの一員として日本展開を包括的に担います。" data-en="We don't just deliver isolated campaigns. We step in as an extension of your team and handle Japan growth from A to Z.">単発のプロモーションにとどまらず、チームの一員として日本展開を包括的に担います。</p>
+        <p data-ja="日本の市場環境やターゲット層を捉えたうえで、クリエイターとともに動画コンテンツを制作・投稿。効果の高い勝ちパターンを検証し、再現性のある成長をつくります。" data-en="That starts with a clear read on the Japanese market and the people you want to reach. From there we build the content engine, run it with Japanese creators, and keep improving what works.">日本の市場環境やターゲット層を捉えたうえで、クリエイターとともに動画コンテンツを制作・投稿。効果の高い勝ちパターンを検証し、再現性のある成長をつくります。</p>
+        <ul>
+          <li data-ja="市場戦略と日本語ローカライズ" data-en="Market strategy &amp; Japanese localization">市場戦略と日本語ローカライズ</li>
+          <li data-ja="クリエイターの選定・キャスティングから制作まで（TikTok / Instagram）" data-en="Creator sourcing, casting &amp; end-to-end production (TikTok / Instagram)">クリエイターの選定・キャスティングから制作まで（TikTok / Instagram）</li>
+          <li data-ja="UGC・アンバサダープログラムの運用" data-en="UGC &amp; ambassador program management">UGC・アンバサダープログラムの運用</li>
+          <li data-ja="広告配信（Spark Ads）・計測・継続的な改善" data-en="Paid amplification (Spark Ads), tracking &amp; ongoing iteration">広告配信（Spark Ads）・計測・継続的な改善</li>
+        </ul>
+      </div>
+    </div>
+    <div class="how">
+      <h2 data-ja="進め方" data-en="How it works">進め方</h2>
+      <ol>
+        <li><b data-ja="戦略設計" data-en="Strategy.">戦略設計</b><span data-ja="日本でのポジショニング、狙う相手、見るべき数字を決め、最初の一手を合意します。" data-en="We define the Japan positioning, the audience, and the numbers that matter, then agree on what a good first move looks like.">日本でのポジショニング、狙う相手、見るべき数字を決め、最初の一手を合意します。</span></li>
+        <li><b data-ja="クリエイター選定・テスト投稿" data-en="Test &amp; creator execution.">クリエイター選定・テスト投稿</b><span data-ja="日本のクリエイターを選び、日本語で制作・投稿し、まず小さな本数で何が刺さるかを見ます。" data-en="We cast Japanese creators, produce and post in Japanese, and run a focused first set of videos to see what lands.">日本のクリエイターを選び、日本語で制作・投稿し、まず小さな本数で何が刺さるかを見ます。</span></li>
+        <li><b data-ja="効果測定・スケール" data-en="Measure, improve &amp; scale.">効果測定・スケール</b><span data-ja="再生数、インストール数、CPIを追い、効いた動画に広告を乗せ、伸びる型を広げます。" data-en="We track views, installs and cost per install, put paid behind the winners, and keep scaling what works.">再生数、インストール数、CPIを追い、効いた動画に広告を乗せ、伸びる型を広げます。</span></li>
+      </ol>
+    </div>
+    <div class="ask">
+      <div>
+        <h2 data-ja="お問い合わせ" data-en="Contact">お問い合わせ</h2>
+        <p data-ja="アプリの概要をお聞かせください。日本市場での具体的な展開案をご提案します。" data-en="Tell us about your app and we will reply with what we would do in Japan.">アプリの概要をお聞かせください。日本市場での具体的な展開案をご提案します。</p>
+      </div>
+      <a href="mailto:ikuta.ysk@lemmyinc.com?subject=Japan%20Growth">ikuta.ysk@lemmyinc.com</a>
+    </div>
+    <dl class="facts">
+      <div><dt data-ja="会社名" data-en="Company">会社名</dt><dd>lemmy, Inc. (株式会社lemmy)</dd></div>
+      <div><dt data-ja="代表者" data-en="Representative">代表者</dt><dd data-ja="代表取締役　生田 優輔" data-en="Yusuke Ikuta, CEO">代表取締役　生田 優輔</dd></div>
+      <div><dt data-ja="所在地" data-en="Location">所在地</dt><dd data-ja="東京都港区南青山3-1-36 青山丸竹ビル6F" data-en="6F Aoyama Marutake Bldg.<br>3-1-36 Minami-Aoyama, Minato-ku<br>Tokyo 107-0062, Japan">東京都港区南青山3-1-36 青山丸竹ビル6F</dd></div>
+    </dl>
+  </article>
+</main>
+
+<footer>
+  <div>© 2026 lemmy, Inc.</div>
+  <div><a href="../">lemmyinc.com</a> · <a href="./" data-ja="日本展開支援" data-en="Japan Growth">日本展開支援</a></div>
+  <div data-ja="東京都港区南青山" data-en="Minami-Aoyama, Tokyo">東京都港区南青山</div>
+</footer>
+
+<script>
+(function () {
+  var KEY = 'lemmy-lang';
+  var d = document.documentElement;
+
+  function each(sel, fn) { Array.prototype.forEach.call(document.querySelectorAll(sel), fn); }
+
+  function hrefWithLang(href, lang) {
+    if (/^(mailto:|tel:|javascript:|#)/i.test(href)) return href;
+    var m = href.match(/^([^?#]*)(#.*)?$/);
+    if (!m) return href;
+    // keep Japanese URLs clean (auto-detect covers Japan); mark English explicitly
+    return m[1] + (lang === 'en' ? '?lang=en' : '') + (m[2] || '');
+  }
+
+  function apply(lang) {
+    d.setAttribute('lang', lang);
+    d.setAttribute('data-lang', lang);
+    each('[data-ja]', function (el) {
+      var v = el.getAttribute('data-' + lang);
+      if (v === null) return;
+      if (/<[a-z][\s\S]*>/i.test(v)) el.innerHTML = v; else el.textContent = v;
+    });
+    document.title = d.getAttribute('data-title-' + lang) || document.title;
+    var ogt = document.querySelector('meta[property="og:title"]');
+    if (ogt) ogt.setAttribute('content', document.title);
+    var desc = document.querySelector('meta[name="description"]');
+    if (desc) desc.setAttribute('content', d.getAttribute('data-desc-' + lang) || '');
+    var og = document.querySelector('meta[property="og:description"]');
+    if (og) og.setAttribute('content', d.getAttribute('data-desc-' + lang) || '');
+    var ogl = document.querySelector('meta[property="og:locale"]');
+    if (ogl) ogl.setAttribute('content', lang === 'ja' ? 'ja_JP' : 'en_US');
+    each('[data-lang-btn]', function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-lang-btn') === lang ? 'true' : 'false');
+    });
+    each('a[href]', function (a) {
+      var h = a.getAttribute('href');
+      if (!h || /^(mailto:|tel:|javascript:|#)/i.test(h)) return;
+      if (!a.hasAttribute('data-base-href')) a.setAttribute('data-base-href', h);
+      a.setAttribute('href', hrefWithLang(a.getAttribute('data-base-href'), lang));
+    });
+  }
+
+  function choose(lang, remember) {
+    apply(lang);
+    window.__lemmyLang = lang;
+    if (remember) { try { localStorage.setItem(KEY, lang); } catch (e) {} }
+    try {
+      var u = new URL(location.href);
+      u.searchParams.set('lang', lang);
+      history.replaceState(null, '', u.pathname + u.search + u.hash);
+    } catch (e) {}
+  }
+
+  each('[data-lang-btn]', function (b) {
+    b.addEventListener('click', function () {
+      choose(b.getAttribute('data-lang-btn'), true);
+    });
+  });
+
+  apply(window.__lemmyLang || d.getAttribute('data-lang') || 'ja');
+})();
+</script>
+</body>
+</html>
