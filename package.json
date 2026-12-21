@@ -1,0 +1,20 @@
+{
+  "name": "lemmyinc-com",
+  "version": "4.0.0",
+  "private": true,
+  "description": "lemmyinc.com: static prerendered site for lemmy, Inc. in 8 languages",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "images": "python3 scripts/optimize-images.py",
+    "build": "node src/build.mjs",
+    "verify": "node src/verify.mjs",
+    "e2e": "node scripts/e2e-verify.mjs",
+    "check": "npm run build && npm run verify && npm run e2e && python3 /workspace/lemmy-hub/bin/security-audit.py"
+  },
+  "devDependencies": {
+    "valibot": "^1.6.0"
+  }
+}

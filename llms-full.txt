@@ -1,0 +1,68 @@
+# lemmy, Inc. (株式会社lemmy) — full facts
+
+> Canonical facts about lemmy, Inc. and SpinSpread, mirrored from the visible text of https://lemmyinc.com/. This file contains only what the site states.
+
+## Entity
+
+| Field | Value |
+|---|---|
+| Legal name | 株式会社lemmy / lemmy, Inc. |
+| Service | SpinSpread |
+| CEO | Yusuke Ikuta (生田 優輔) |
+| Founded | February 2025 (2025年2月) |
+| Headquarters | 6F Aoyama Marutake Bldg., 3-1-36 Minami-Aoyama, Minato-ku, Tokyo 107-0062, Japan |
+| 所在地 | 〒107-0062 東京都港区南青山3-1-36 青山丸竹ビル6F |
+| Email | hello.ceo@lemmyinc.com |
+| Website | https://lemmyinc.com/ |
+
+## English
+
+lemmy is a Tokyo studio that brings overseas consumer apps to Japan. Through the eyes of Japanese creators, people meet your app not as an advertisement, but as a small moment of everyday life. From Minami-Aoyama, we shape that introduction together with you.
+
+### What is lemmy, Inc.?
+
+lemmy, Inc. (株式会社lemmy) is a studio in Minami-Aoyama, Tokyo, founded in February 2025. We help overseas consumer apps find a natural place in everyday life in Japan. Our CEO is Yusuke Ikuta.
+
+### What is SpinSpread?
+
+SpinSpread is lemmy’s TikTok-first creator service. Together with Japanese creators, we plan the everyday moments where an app fits naturally, and the creators share them on their own accounts, clearly labeled as PR.
+
+### Who is SpinSpread for?
+
+Overseas consumer app companies preparing to launch in Japan, or already available here. You don’t need a team on the ground: lemmy handles every Japanese-language conversation with creators.
+
+### How do we get in touch?
+
+Email us at hello.ceo@lemmyinc.com. A line about your app and what you hope to do in Japan is plenty — we share all the details by email.
+
+## 日本語
+
+lemmyは、海外のコンシューマーアプリを日本に届けるスタジオです。日本のつくり手のまなざしを通して、広告ではなく、暮らしのひとこまとして出会ってもらう。その届け方を、東京・南青山から一緒に考えています。
+
+### 株式会社lemmyは、どんな会社ですか？
+
+株式会社lemmy（lemmy, Inc.）は、2025年2月に設立した東京・南青山のスタジオです。海外のコンシューマーアプリが、日本の毎日に自然になじむよう、その届け方を考えています。代表取締役は生田 優輔です。
+
+### SpinSpreadとは何ですか？
+
+SpinSpreadは、TikTokを軸にしたlemmyのクリエイター施策です。日本のクリエイターと一緒に、アプリが暮らしに自然になじむ場面を企画し、クリエイターご本人のアカウントから、PRであることを明記して投稿します。
+
+### どんな企業が対象ですか？
+
+日本進出を準備している、またはすでに日本で提供している海外のアプリ企業です。日本に現地チームがなくても大丈夫です。クリエイターとの日本語のやり取りは、lemmyが担当します。
+
+### どうすれば相談できますか？
+
+hello.ceo@lemmyinc.com までメールでご連絡ください。アプリのこと、日本で叶えたいことを、ひとことからで大丈夫です。詳細はメールでご案内します。
+
+## Pages in every language
+
+- [lemmyinc.com (English, default)](https://lemmyinc.com/)
+- [English](https://lemmyinc.com/en/) — en
+- [日本語](https://lemmyinc.com/ja/) — ja
+- [한국어](https://lemmyinc.com/ko/) — ko
+- [简体中文](https://lemmyinc.com/zh-hans/) — zh-Hans
+- [繁體中文](https://lemmyinc.com/zh-hant/) — zh-Hant
+- [Français](https://lemmyinc.com/fr/) — fr
+- [Deutsch](https://lemmyinc.com/de/) — de
+- [Español](https://lemmyinc.com/es/) — es

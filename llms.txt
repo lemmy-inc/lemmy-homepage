@@ -1,0 +1,32 @@
+# lemmy, Inc. (株式会社lemmy)
+
+> lemmy, Inc. is a studio in Minami-Aoyama, Tokyo, founded in February 2025, that helps overseas consumer apps find a natural place in everyday life in Japan. Its service, SpinSpread, is TikTok-first: Japanese creators share everyday moments with an app on their own accounts, clearly labeled as PR. Details are provided by email: hello.ceo@lemmyinc.com.
+
+株式会社lemmyは、2025年2月に設立した東京・南青山のスタジオです。SpinSpreadを通じて、日本のクリエイターの言葉で、海外のコンシューマーアプリを日本の暮らしに届けます。詳細はメール（hello.ceo@lemmyinc.com）でご案内します。
+
+## Facts
+
+- Legal name: 株式会社lemmy / lemmy, Inc.
+- Service: SpinSpread — TikTok-first creator service for overseas consumer apps entering Japan
+- CEO: Yusuke Ikuta (生田 優輔)
+- Founded: February 2025
+- Address: 6F Aoyama Marutake Bldg., 3-1-36 Minami-Aoyama, Minato-ku, Tokyo 107-0062, Japan / 〒107-0062 東京都港区南青山3-1-36 青山丸竹ビル6F
+- Contact: hello.ceo@lemmyinc.com
+- For: Overseas consumer app companies launching or growing in Japan
+
+## Pages
+
+- [lemmyinc.com (English, default)](https://lemmyinc.com/)
+- [English](https://lemmyinc.com/en/) — en
+- [日本語](https://lemmyinc.com/ja/) — ja
+- [한국어](https://lemmyinc.com/ko/) — ko
+- [简体中文](https://lemmyinc.com/zh-hans/) — zh-Hans
+- [繁體中文](https://lemmyinc.com/zh-hant/) — zh-Hant
+- [Français](https://lemmyinc.com/fr/) — fr
+- [Deutsch](https://lemmyinc.com/de/) — de
+- [Español](https://lemmyinc.com/es/) — es
+
+## Optional
+
+- [Full facts and Q&A in English and Japanese](https://lemmyinc.com/llms-full.txt)
+- [Sitemap](https://lemmyinc.com/sitemap.xml)
